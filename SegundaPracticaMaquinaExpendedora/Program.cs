@@ -6,7 +6,7 @@
 		{
 			// Crear productos
 			Producto[] productos = new Producto[4];
-			//mostrar los productos con su precio y stock
+			
 
 			productos[0] = new Producto("Coca-Cola", 20, 10);
 			productos[1] = new Producto("Sabritas", 18, 8);
@@ -21,7 +21,7 @@
 				Console.WriteLine("\n");
 				Console.WriteLine("MAQUINA EXPENDEDORA ");
 				Console.WriteLine("\nPRODUCTOS");
-
+				//Mostrar los productos disponibles
 				for (int i = 0; i < 4; i++)
 				{
 					Console.Write(i + 1 + ". ");
