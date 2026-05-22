@@ -6,6 +6,7 @@
 		{
 			// Crear productos
 			Producto[] productos = new Producto[4];
+			//mostrar los productos con su precio y stock
 
 			productos[0] = new Producto("Coca-Cola", 20, 10);
 			productos[1] = new Producto("Sabritas", 18, 8);
